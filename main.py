@@ -1,6 +1,3 @@
-"""
-TaskFlow — умный список дел с приоритетами.
-"""
 import tkinter as tk
 from gui import TaskFlowApp
 

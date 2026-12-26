@@ -1,4 +1,33 @@
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# PyInstaller & builds
+build/
+dist/
+*.spec
+
+# Inno Setup output
+installer/
+*.exe
+
+# IDE
 .idea/
+.vscode/
+
+# Локальные данные и экспорт
 tasks.json
+tasks.json.*
+ai_weights.json
+settings.json
+*.csv
+
+# ОС
+Thumbs.db
+.DS_Store
