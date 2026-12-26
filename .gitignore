@@ -31,3 +31,4 @@ settings.json
 # ОС
 Thumbs.db
 .DS_Store
+Add-Content -Path .gitignore -Value "`ninstaller.iss"
